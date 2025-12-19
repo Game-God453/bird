@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+
+# System
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
